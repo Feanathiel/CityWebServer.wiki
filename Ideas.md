@@ -1,7 +1,7 @@
 ## Maybe
 **Vehicle subjects**
 
-While some vehicles may import or export, others are just commute. Trying to make a chart out of this.
+While some vehicles may import or export, others are just commute. Trying to make a chart out of this. [DONE: Car reasons]
 
 ## Won't implement
 **Total workplace count per education level**
